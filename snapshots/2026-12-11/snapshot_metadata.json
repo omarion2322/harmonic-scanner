@@ -1,0 +1,20 @@
+{
+  "snapshot_date": "2026-12-11",
+  "generated_at_utc": "2026-12-11T14:01:59.740358+00:00",
+  "source_commit": "4893904b154838f9e1d60b70045f76345db68874",
+  "workflow_run_id": "48782961728",
+  "workflow_run_url": "https://github.com/omarion2322/harmonic-scanner/actions/runs/48782961728",
+  "tp_strategy": "MITCH",
+  "timeframes": [
+    {
+      "timeframe": "1d",
+      "status": "included",
+      "source_report": "reports/2026-12-11/1d/harmonic_report_2026-12-11_1d.txt"
+    },
+    {
+      "timeframe": "1wk",
+      "status": "included",
+      "source_report": "reports/2026-12-11/1wk/harmonic_report_2026-12-11_1wk.txt"
+    }
+  ]
+}
